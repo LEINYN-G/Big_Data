@@ -25,6 +25,13 @@ The project evaluates the empirical **Privacy–Utility Trade-Off** across multi
 ## 🗂️ Dataset Architecture & Sensitivity Classification
 A synthetic structured dataset of **50,000 patient records** was engineered with strict domain clamping (`Annual_Income` \(\in [\$15,000, \$250,000]\); `Medical_Claim_Cost` \(\in [\$500, \$100,000]\)) to guarantee bounded L₁ global sensitivity.
 
+## 🔗 Dataset Source
+* **Source Type:** Programmatically Generated Synthetic Dataset (No external URL required)
+* **Reproducibility Seed:** `np.random.seed(42)`
+* **Record Count:** $N = 50,000$ patient healthcare and financial records
+* **Exported File (Optional):** [`synthetic_patient_data.csv`](./synthetic_patient_data.csv) *(generated via `df.to_csv('synthetic_patient_data.csv', index=False)`)*
+
+
 | Attribute | Data Type | Sensitivity Tier | Governance & Privacy Justification |
 | :--- | :--- | :--- | :--- |
 | `Patient_ID` | `String` | **Direct Identifier** | Uniquely identifies individuals; must be masked or dropped prior to query execution. |
