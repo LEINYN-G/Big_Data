@@ -71,6 +71,9 @@ Empirical performance benchmarking demonstrated clear differences in rendering s
 ### Tableau: Line chart
 ![Seaborn: Monthly Total Sales Trend (2024)](sns_2_line.png)
 
+### Tableau: Scatter chart
+![Seaborn: Monthly Total Sales Trend (2024)](sns_3_scatter.png)
+
 
 ## 💡 Final Recommendations
 
