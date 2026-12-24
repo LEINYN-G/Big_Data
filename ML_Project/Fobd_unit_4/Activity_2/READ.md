@@ -68,6 +68,10 @@ Empirical performance benchmarking demonstrated clear differences in rendering s
 ### Seaborn: Monthly Total Sales Trend (2024)
 ![Seaborn: Monthly Total Sales Trend (2024)](bar1.png)
 
+### Tableau: Line chart
+![Seaborn: Monthly Total Sales Trend (2024)](sns_2_line.png)
+
+
 ## 💡 Final Recommendations
 
 Based on experimental evidence, no single tool dominates every analytical scenario; tool selection should align with workflow objectives:
