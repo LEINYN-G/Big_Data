@@ -66,7 +66,7 @@ Empirical performance benchmarking demonstrated clear differences in rendering s
 ## 📈 Sample Visual Output
 
 ### Seaborn: Monthly Total Sales Trend (2024)
-![Seaborn Monthly Total Sales Trend 2024](Activity_2/bar1.png)
+![Seaborn: Monthly Total Sales Trend (2024)](bar1.png)
 
 ## 💡 Final Recommendations
 
