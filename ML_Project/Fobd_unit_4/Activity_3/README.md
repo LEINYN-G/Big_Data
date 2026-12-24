@@ -88,7 +88,7 @@ pip install yfinance pandas numpy matplotlib seaborn mplfinance scikit-learn sci
 ## 📊 Visual Outputs
 
 ### 60-Day Candlestick & Volume Chart
-![AAPL Candlestick Chart](https://github.com)
+![AAPL Candlestick Chart](outputs/candle_stick_chart.png)
 
 ---
 
