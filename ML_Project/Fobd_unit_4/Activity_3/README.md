@@ -90,6 +90,12 @@ pip install yfinance pandas numpy matplotlib seaborn mplfinance scikit-learn sci
 ### 60-Day Candlestick & Volume Chart
 ![AAPL Candlestick Chart](outputs/candle_stick_chart.png)
 
+### Return Distribution Trend
+![AAPL Candlestick Chart](outputs/return_distribution.png)
+
+### Price Trend
+![AAPL Candlestick Chart](outputs/price_trend.png)
+
 ---
 
 ## ⚠️ Disclaimer
