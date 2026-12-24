@@ -1,0 +1,14 @@
+yfinance
+pandas
+numpy
+matplotlib
+seaborn
+mplfinance
+scikit-learn
+scipy
+jupyter
+ipykernel
+
+anyone can clone this repository and can install the exact environment with:
+
+pip install -r requirements.txt
