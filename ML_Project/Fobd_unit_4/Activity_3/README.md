@@ -27,6 +27,11 @@ This project implements an end-to-end financial analytics workflow in Python—c
 * **Data Visualization:** `matplotlib`, `seaborn`, `mplfinance`
 
 ---
+---
+## 🔗 Data Source
+* **Provider:** [Yahoo Finance – Apple Inc. (AAPL) Historical Data](https://finance.yahoo.com/quote/AAPL/history/)
+* **Extraction Method:** Programmatic API retrieval via the [`yfinance`](https://pypi.org) Python package (`AAPL`, `2025-01-01` to `2026-01-01`).
+---
 
 ## 📂 Project Structure
 ```text
