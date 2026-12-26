@@ -27,3 +27,6 @@ A production-inspired simulation of **Distributed Big Data Encryption at Rest** 
 |  - RBAC Policy Engine     |   |  - Stores ONLY Ciphertext + EDEK  |
 |  - Immutable Audit Logs   |   |  - Zero Plaintext on Disk         |
 +---------------------------+   +-----------------------------------+
+
+Key Durability & Disaster Recovery: 
+While Cryptographic Erasure enables intentional compliance deletion, accidental key loss is prevented in production via HSM multi-region key replication, M-of-N Shamir’s Secret Sharing for root key escrow, and a 30-day KMS PendingDeletion cooling-off period before permanent KEK zeroization.
