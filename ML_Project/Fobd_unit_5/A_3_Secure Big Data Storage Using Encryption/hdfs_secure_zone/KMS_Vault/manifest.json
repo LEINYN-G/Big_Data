@@ -1,0 +1,30 @@
+[
+  {
+    "block_id": 0,
+    "path": "hdfs_secure_zone/encrypted_blocks/part-0000.enc",
+    "nonce_hex": "69c5038f7c9f4ac3bdc1e043",
+    "edek_hex": "febd181eae560c75ada7b07462235ca88decfa4b652f0dd22415d7178000eb9833742ee937a16f2f",
+    "aad": "zone=ez_genomic_prod|block=0"
+  },
+  {
+    "block_id": 1,
+    "path": "hdfs_secure_zone/encrypted_blocks/part-0001.enc",
+    "nonce_hex": "16cb252f53eaff9bea20c452",
+    "edek_hex": "5a986daa6ab1c834f62d168c13b53881886b61d0e048dc2a460f3988865330cd92ef189c14c64e53",
+    "aad": "zone=ez_genomic_prod|block=1"
+  },
+  {
+    "block_id": 2,
+    "path": "hdfs_secure_zone/encrypted_blocks/part-0002.enc",
+    "nonce_hex": "d53c9d2ddad9fbbdee2838b4",
+    "edek_hex": "7add30b8698142dd28d7627db53445784da9c69406b16cb64d1b88a0e5c7023bf284c50c81e82fde",
+    "aad": "zone=ez_genomic_prod|block=2"
+  },
+  {
+    "block_id": 3,
+    "path": "hdfs_secure_zone/encrypted_blocks/part-0003.enc",
+    "nonce_hex": "20c46b8fdea4ff9f6a235466",
+    "edek_hex": "5b48a46b192404bf039bff167934467eac3a253bbea47494435e1fd7988001f0c65daedbbbd9112b",
+    "aad": "zone=ez_genomic_prod|block=3"
+  }
+]
